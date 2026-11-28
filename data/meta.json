@@ -1,11 +1,11 @@
 {
-  "started_at": "2026-11-28T12:46:53.881934+00:00",
+  "started_at": "2026-11-28T21:36:29.009585+00:00",
   "companies": 398,
   "source_counts": {
     "theirstack": 0,
     "coresignal": 0,
     "jobspipe": 0,
-    "ats": 36412
+    "ats": 36601
   },
   "errors": [],
   "skipped_no_key": [
@@ -13,15 +13,11 @@
     "coresignal (no key or empty)",
     "jobspipe (no key or empty)"
   ],
-  "finished_at": "2026-11-28T12:47:21.926208+00:00",
-  "raw_jobs": 29416,
-  "kept_jobs": 1,
+  "finished_at": "2026-11-28T21:36:47.476459+00:00",
+  "raw_jobs": 29587,
+  "kept_jobs": 0,
   "posted_within_hours": 24,
-  "ats_breakdown": {
-    "greenhouse": 1
-  },
-  "layer_breakdown": {
-    "company-career-page": 1
-  },
+  "ats_breakdown": {},
+  "layer_breakdown": {},
   "resume_file": "resume.example.md"
 }
