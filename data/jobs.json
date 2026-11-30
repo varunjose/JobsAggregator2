@@ -1,1 +1,102 @@
-[]
+[
+  {
+    "job_id": "workday:nvidia:['JR2024421']:Posted Today",
+    "title": "Principal Block and File Storage Software Engineer, Linux - DGX Cloud",
+    "company": "Nvidia",
+    "location": "US, CA, Santa Clara",
+    "country": "US",
+    "remote": false,
+    "ats": "workday",
+    "source": "company-career-page",
+    "posted_at": "2026-11-30T15:00:19.480083+00:00",
+    "discovered_at": "2026-11-30T15:00:19.480089+00:00",
+    "description": "",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Block-File-Storage-Software-Engineer--Linux---DGX-Cloud_JR2024421",
+    "original_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Block-File-Storage-Software-Engineer--Linux---DGX-Cloud_JR2024421",
+    "is_active": true,
+    "department": null,
+    "score": 6.4,
+    "score_reasons": [
+      "title:software engineer",
+      "skills:engineer,software"
+    ]
+  },
+  {
+    "job_id": "greenhouse:8964441002",
+    "title": "Staff Software Engineer - Product Security",
+    "company": "Faire",
+    "location": "San Francisco, CA",
+    "country": "US",
+    "remote": false,
+    "ats": "greenhouse",
+    "source": "company-career-page",
+    "posted_at": "2026-11-30T14:28:59+00:00",
+    "discovered_at": "2026-11-30T15:00:06.968861+00:00",
+    "description": "",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "apply_url": "https://boards.greenhouse.io/faire/jobs/8964441002?gh_jid=8964441002",
+    "original_url": "https://boards.greenhouse.io/faire/jobs/8964441002?gh_jid=8964441002",
+    "is_active": true,
+    "department": null,
+    "score": 6.4,
+    "score_reasons": [
+      "title:software engineer",
+      "skills:engineer,software"
+    ]
+  },
+  {
+    "job_id": "greenhouse:6273062004",
+    "title": "Security Software Engineer, Detection & Response",
+    "company": "Vercel",
+    "location": "Remote - United States",
+    "country": "US",
+    "remote": true,
+    "ats": "greenhouse",
+    "source": "company-career-page",
+    "posted_at": "2026-11-30T05:05:39+00:00",
+    "discovered_at": "2026-11-30T15:00:06.986223+00:00",
+    "description": "",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
+    "original_url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
+    "is_active": true,
+    "department": null,
+    "score": 6.9,
+    "score_reasons": [
+      "title:software engineer",
+      "skills:engineer,software"
+    ]
+  },
+  {
+    "job_id": "ashby:d7c53f7a-ce66-4ecb-91f6-75b1565d4d62",
+    "title": "Software Engineer (Full-Stack) - Mid to Senior Level",
+    "company": "Runpod",
+    "location": "Remote - USA",
+    "country": "US",
+    "remote": true,
+    "ats": "ashby",
+    "source": "company-career-page",
+    "posted_at": "2026-11-30T04:01:22.414000+00:00",
+    "discovered_at": "2026-11-30T15:00:13.491610+00:00",
+    "description": "Runpod is pioneering the future of AI and machine learning, offering cutting-edge cloud infrastructure for full-stack AI applications. Founded in 2022, we are a rapidly growing, well-funded company with a remote-first organization spread globally. Our mission is to empower innovators and enterprises to unlock AI's true potential, driving technology and transforming industries. Join us as we shape the future of AI. We are looking to hire a Full-Stack Engineer. As a Full-Stack Software Engineer at Runpod, you will work alongside experienced engineers and developers, contributing to the development of tools that bridge AI engineering and scalable infrastructure. This role offers a unique opportunity to grow your skills while making a tangible impact on the products and services that shape AI innovation. Responsibilities: Contribute to Frontend & Backend Development: Assist in building, maintaining, and enhancing user interfaces, APIs, and other core components of our platform using Python, Typescript, and Go Lang (with a primary focus on Python and Typescript). SDK Support & Development: Work with our open-source SDK to ensure it remains intuitive and effective for developers integrating with Runpod\u2019s platform. Collaboration with Engineering & AI Teams: Support cross-functional teams by developing features and addressing bugs that enhance the user experience for AI engineers and researchers. Testing & Code Quality: Write clean, maintainable code with an emphasis on performance and scalability, following best practices for testing and continuous integration. Learning & Development: Participate in code reviews, mentorship opportunities, and continuous learning to deepen your expertise in full-stack development. Requirements: Programming Skills: Some experience with Go Lang\u2026",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "apply_url": "https://jobs.ashbyhq.com/runpod/d7c53f7a-ce66-4ecb-91f6-75b1565d4d62",
+    "original_url": "https://jobs.ashbyhq.com/runpod/d7c53f7a-ce66-4ecb-91f6-75b1565d4d62",
+    "is_active": true,
+    "department": "Engineering",
+    "score": 12.9,
+    "score_reasons": [
+      "title:software engineer",
+      "skills:docker,engineer,engineering,fastapi,python,skills"
+    ]
+  }
+]
