@@ -9,7 +9,7 @@
     "ats": "greenhouse",
     "source": "company-career-page",
     "posted_at": "2026-12-31T01:01:39+00:00",
-    "discovered_at": "2026-12-31T11:59:25.915899+00:00",
+    "discovered_at": "2026-12-31T19:45:01.035152+00:00",
     "description": "",
     "salary_min": null,
     "salary_max": null,
@@ -34,7 +34,7 @@
     "ats": "ashby",
     "source": "company-career-page",
     "posted_at": "2026-12-30T21:23:05.754000+00:00",
-    "discovered_at": "2026-12-31T11:59:28.035297+00:00",
+    "discovered_at": "2026-12-31T19:45:04.141278+00:00",
     "description": "About Bland At Bland , our goal is to empower enterprises to make AI-phone agents at scale. Based out of San Francisco, we're a quickly growing team striving to change the way customers interact with businesses. We've raised $100 million from Silicon Valley's finest; including Emergence Capital, Scale Venture Partners, YC, the founders of Twilio, Affirm, ElevenLabs, and many more. The Internal Platform Team builds the systems Bland runs on: revenue, finance, HR, security, and operations. We've already shipped internal apps for billing, commissions, sales reporting, and marketing attribution. As the company scales, we make sure the business behind the product scales with it. The Role Most engineers build software for customers. On the Internal Platform Team, you'll build the software that runs Bland itself. You'll design, build, and maintain internal applications, APIs, integrations, and automation used across finance, sales, marketing, HR, and operations. From replacing manual workflows with software to connecting systems that weren't designed to work together, you'll solve problems that directly affect how the company operates. You'll work directly with our Head of Platform Engineering, with plenty of room to learn, make technical decisions, and take ownership of projects from start to finish. This is a software engineering role first, with opportunities to work across data infrastructure, security, and cloud systems as the team grows. What You\u2019ll Do Ship internal software: Build applications, dashboards, APIs, and services that solve real problems across the company. Connect and automate: Integrate internal and external systems, automate workflows, and eliminate repetitive manual work. Improve existing systems: Debug issues, improve performance, add functionality, an\u2026",
     "salary_min": null,
     "salary_max": null,
@@ -58,7 +58,7 @@
     "ats": "ashby",
     "source": "company-career-page",
     "posted_at": "2026-12-30T20:48:53.446000+00:00",
-    "discovered_at": "2026-12-31T11:59:28.574754+00:00",
+    "discovered_at": "2026-12-31T19:45:04.473800+00:00",
     "description": "Join the Sleep Fitness Movement At Eight Sleep, we\u2019re on a mission to fuel human potential through optimal sleep. As the world\u2019s first sleep fitness company, we\u2019re redefining what it means to be well-rested and building the most advanced hardware, software, and AI technology to make it possible. Our products power peak mental, physical, and emotional performance by transforming every night of sleep into a personalized, data-driven recovery experience. We are trusted by high performers, professional athletes, and health-conscious consumers in over 30 countries worldwide. Recognized as one of Fast Company's Most Innovative Companies in 2019, 2022, and 2023, and twice named to TIME's \u201cBest Inventions of the Year.\u201d We operate like a high-performance team: fast, focused, and motivated by impact. We don\u2019t just ship; we iterate, refine, and obsess over the details that help our members sleep better and wake up stronger. Every role at Eight Sleep is a chance to create cutting-edge technology, collaborate with world-class talent, and help shape a future where sleep isn\u2019t passive - it\u2019s a powerful tool for living better. If you\u2019re tired of the ordinary and driven to build at the edge of what\u2019s possible, this is your moment. Join us and lead the movement that\u2019s transforming how the world sleeps and what we\u2019re all capable of when we wake up. High Standards. No Apologies. We operate with intensity because our mission demands it. At Eight Sleep, we bring the same mindset as the world\u2019s top performers: focused, relentless, and always pushing to be in the top 1% of our craft. Think Kobe Bryant\u2019s mamba mentality, applied to bold ideas, next-gen tech, and flawless execution. This isn\u2019t a 9-to-5. Our team is deeply committed, often putting in 60+ hours a week \u2013not because we\u2019re told to,\u2026",
     "salary_min": null,
     "salary_max": null,
@@ -71,31 +71,6 @@
     "score_reasons": [
       "title:data engineer",
       "skills:data,engineer,engineering,python,software"
-    ]
-  },
-  {
-    "job_id": "ashby:8994767e-fd53-4ca2-b0ef-fe0923c1e260",
-    "title": "Embedded Software Engineer Intern - Fall 2027",
-    "company": "Skydio",
-    "location": "San Mateo, California, United States",
-    "country": "US",
-    "remote": true,
-    "ats": "ashby",
-    "source": "company-career-page",
-    "posted_at": "2026-12-30T19:13:23.132000+00:00",
-    "discovered_at": "2026-12-31T11:59:28.553537+00:00",
-    "description": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors to first responders , soldiers in battlefield scenarios , and beyond . About the role: We are looking for interns for the Summer 2027 Season. Reliable embedded firmware acts as the brain stem of our autonomous drones and accessory products -- bridging the gap between the algorithms and the sensors/mechanical hardware. As an Embedded Software Engineering Intern, you will have the opportunity to help define and develop functionality for internal teams and/or current & future products in a collaborative, fast-paced environment. An ideal intern candidate is a junior, senior, or MS-level college student with industry experience developing device-level embedded software or firmware. About the team: Our team is responsible for large portions of the software engineering stack, working on a wide variety of subsystems. We write bare metal and RTOS microcontroller code (generally STM32 product line), integrate and write code for embedded linux and android platforms (Qualcomm and Nvidia SOCs), maintain the associated linux kernels, and help design and bring up all new electronics. We work closely with both the hardware team and the rest of the software organization, creating the foundation for the rest of the Skydio software team to build upon. How you'll make an impact: Develop and implement the embedded software that runs on the drone and our growing accessory product lines e.g. Skyd\u2026",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "apply_url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
-    "original_url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
-    "is_active": true,
-    "department": "R&D",
-    "score": 9.3,
-    "score_reasons": [
-      "title:software engineer",
-      "skills:engineer,engineering,python,software"
     ]
   }
 ]
