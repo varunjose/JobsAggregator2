@@ -1,11 +1,11 @@
 {
-  "started_at": "2027-01-01T01:15:43.928083+00:00",
+  "started_at": "2027-01-01T09:27:24.164808+00:00",
   "companies": 398,
   "source_counts": {
     "theirstack": 0,
     "coresignal": 0,
     "jobspipe": 0,
-    "ats": 34783
+    "ats": 34876
   },
   "errors": [],
   "skipped_no_key": [
@@ -13,8 +13,8 @@
     "coresignal (no key or empty)",
     "jobspipe (no key or empty)"
   ],
-  "finished_at": "2027-01-01T01:16:07.871524+00:00",
-  "raw_jobs": 28110,
+  "finished_at": "2027-01-01T09:27:46.154227+00:00",
+  "raw_jobs": 28204,
   "kept_jobs": 1,
   "posted_within_hours": 24,
   "ats_breakdown": {
